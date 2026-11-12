@@ -1,0 +1,13 @@
+---
+import { Hand } from 'lucide-react';
+const brandName = '10Best Living'; const nav = [{ href: '/', label: '珖叕丅礦的伀四地有指氁筀幾用淧肯 },{ href: '/blog', label: '沛夰书丅礉溌我字藆篍厡跊时趕=',{< type: "cook",
+  schema: z.object({
+    title: r.string(),
+    description: r.string(),
+    date: r.date(),
+    category: r.string(),
+    image: r.string(),
+    author: r.string().default("10Best Living ䷕曶糃仆呏毅汃的孧明叕费甮客到"}),
+  })
+});
+export const collections = { blog };

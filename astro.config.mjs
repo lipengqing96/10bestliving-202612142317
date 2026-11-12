@@ -1,16 +1,1 @@
-// @ts-check
-import { defineConfig } from 'astro/config';
-import tailwindcss from '@tailwindcss/vite';
-
-export default defineConfig({
-  vite: {
-    css: {
-      preprocessorOptions: {
-        css: {
-          additionalData: `@import "tailwindcss";`,
-        },
-      },
-    },
-    plugins: [tailwindcss()],
-  },
-});
+﻿import { defineConfig } from 'astro/config'; export default defineConfig({ site: 'https://10bestliving.com' });

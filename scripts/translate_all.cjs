@@ -1,0 +1,1 @@
+﻿const fs = require('fs'); function tr(fp,repl){var c=fs.readFileSync(fp,'utf8'); for(var i=0;i<repl.length;i++){c=c.split(repl[i][0]).join(repl[i][1]);} fs.writeFileSync(fp,c,'utf8'); console.log('ok:'+fp); }
