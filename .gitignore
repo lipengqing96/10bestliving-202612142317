@@ -28,3 +28,4 @@ gen_test.txt
 test.html
 package-lock.json
 dist/
+.github/
