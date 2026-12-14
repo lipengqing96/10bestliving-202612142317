@@ -26,6 +26,5 @@ pnpm-debug.log*
 astro.config.mjs.bak
 gen_test.txt
 test.html
-package-lock.json
 dist/
 .github/
