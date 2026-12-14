@@ -262,7 +262,7 @@ const allReviews = [
         {featuredReviews.slice(0, 3).map((review, i) => (
           <a
             href={`/blog/${review.slug}`}
-            class="bg-white rounded-2xl overflow-hidden shadow-[0_2px_16px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-all duration-300 group"
+            class="relative bg-white rounded-2xl overflow-hidden shadow-[0_2px_16px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-all duration-300 group"
             data-aos="fade-up"
             data-aos-delay={i * 100}
           >
@@ -303,7 +303,7 @@ const allReviews = [
         {featuredReviews.slice(3).map((review, i) => (
           <a
             href={`/blog/${review.slug}`}
-            class="bg-white rounded-2xl overflow-hidden shadow-[0_2px_16px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-all duration-300 group"
+            class="relative bg-white rounded-2xl overflow-hidden shadow-[0_2px_16px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_32px_rgba(0,0,0,0.12)] transition-all duration-300 group"
             data-aos="fade-up"
             data-aos-delay={(i + 3) * 100}
           >
